@@ -1,7 +1,0 @@
-table, tr, th, td{
-    border: solid black 2px;
-    border-collapse: collapse;
-    background-color: rgb(255, 182, 255);
-    color: rgb(148, 7, 106);
-    padding: auto;
-}
